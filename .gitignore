@@ -1,0 +1,7 @@
+/.kilo
+/__pycache__
+/bio_llama3_lora
+/chroma_bio_db
+/models
+/systemctl
+/udo systemctl edit ollama
