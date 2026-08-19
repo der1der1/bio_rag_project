@@ -5,3 +5,7 @@
 /models
 /systemctl
 /udo systemctl edit ollama
+/bio_llama3_adapter/tokenizer_config.json
+/bio_llama3_adapter/tokenizer.json
+/bio_llama3_adapter/adapter_config.json
+/bio_llama3_adapter/chat_template.jinja

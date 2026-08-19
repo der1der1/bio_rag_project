@@ -93,7 +93,7 @@ training_args = SFTConfig(
     gradient_accumulation_steps=8,
     learning_rate=2e-4,
     logging_steps=5,
-    max_steps=30,               # CPU 訓練 30 步約需 1~2 小時
+    max_steps=189,               # CPU 訓練 30 步約需 1~2 小時。每八筆資料更新一次參數500筆資料 / 8 = 63 次，每63次更新才夠跑完一組500筆資料，此一63次又稱做一個epoch，小資料訓練大約是3~5 epoch因此測試4個 epoch，也就是設定500/8 * 3 =189 steps (四小時)
     use_cpu=True,               # 強制指定使用 CPU
     fp16=False,
     bf16=False,
