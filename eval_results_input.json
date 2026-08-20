@@ -1,0 +1,26 @@
+{
+  "question": [
+    "What is the primary mechanism of action for Pembrolizumab in NSCLC?",
+    "What are common therapeutic targets for lung cancer immunotherapy?"
+  ],
+  "contexts": [
+    [
+      "Title: What Is the Role of Fecal Microbiota Transplantation in Immunotherapy Trials? Current Perspectives and Future Directions.",
+      "Title: Exploring the value of routinely collected data on EQ-5D-5L and other electronic patient-reported outcome measures as prognostic factors in adults with advanced non-small cell lung cancer receiving immunotherapy.",
+      "Abstract: Immune checkpoint inhibitors have a poor effect in treating ovarian cancer, and the specific mechanism is unknown. The purpose of this research was to investigate the impact of XPR1 on controlling autophagy in ovarian cancer. The findings suggested an increase in XPR1 expression in ovarian cancer tissues. The elevated level of its expression was linked to the stage of ovarian cancer, as well as overall survival and progression-free survival"
+    ],
+    [
+      "Title: Antiangiogenic therapy combined with immune checkpoint blockade in urothelial cancer: Systematic review and meta-analysis.",
+      "Title: Reversing NK cell exhaustion: a novel strategy combining immune checkpoint blockade with drug sensitivity enhancement in the treatment of hepatocellular carcinoma.",
+      "Title: What Is the Role of Fecal Microbiota Transplantation in Immunotherapy Trials? Current Perspectives and Future Directions."
+    ]
+  ],
+  "answer": [
+    "The findings of this study suggest that XPR1 may be a potential therapeutic target for ovarian cancer.",
+    "Lung cancer is a leading cause of cancer-related mortality worldwide. Immunotherapy has emerged as a promising therapeutic strategy for lung cancer. The most common therapeutic targets for lung cancer immunotherapy are PD-1/PD-L1 and CTLA-4. PD-1/PD-L1 inhibitors have been approved for the treatment of non-small cell lung cancer (NSCLC) and small cell lung cancer (SCLC). The combination of PD-1/PD-L1 inhibitors with chemotherapy has been shown to improve overall survival (OS) in NSCLC. The combination of PD-1/PD-L1 inhibitors with targeted therapy has been shown to improve OS in NSCLC. The combination of PD-1/PD-L1 inhibitors with"
+  ],
+  "ground_truth": [
+    "Pembrolizumab is a monoclonal antibody that targets the PD-1 receptor, blocking its interaction with PD-L1 and PD-L2 to restore T-cell anti-tumor immune response in NSCLC.",
+    "Key targets include immune checkpoints such as PD-1, PD-L1, and CTLA-4, which help reactivate T-cells to attack lung cancer cells."
+  ]
+}
