@@ -1,0 +1,11 @@
+{
+  "model": "Meta-Llama-3-8B-Instruct",
+  "training_samples": 528,
+  "custom_qa_samples": 28,
+  "pubmedqa_samples": 500,
+  "epochs": 4,
+  "max_steps": 264,
+  "learning_rate": 0.0002,
+  "lora_r": 8,
+  "output_dir": "./bio_llama3_adapter_v2"
+}

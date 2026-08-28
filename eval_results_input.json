@@ -5,19 +5,19 @@
   ],
   "contexts": [
     [
-      "Title: What Is the Role of Fecal Microbiota Transplantation in Immunotherapy Trials? Current Perspectives and Future Directions.",
-      "Title: Exploring the value of routinely collected data on EQ-5D-5L and other electronic patient-reported outcome measures as prognostic factors in adults with advanced non-small cell lung cancer receiving immunotherapy.",
-      "Abstract: Immune checkpoint inhibitors have a poor effect in treating ovarian cancer, and the specific mechanism is unknown. The purpose of this research was to investigate the impact of XPR1 on controlling autophagy in ovarian cancer. The findings suggested an increase in XPR1 expression in ovarian cancer tissues. The elevated level of its expression was linked to the stage of ovarian cancer, as well as overall survival and progression-free survival"
+      ". The model is able to successfully reproduce the observed dynamics of cytokine levels associated with the initial and subsequent TCE doses, accounting for different dosing intervals. In addition, the model suggests a mechanism of action that uncouples cytokine release from tumor cell killing",
+      "Title: Case Report | Pembrolizumab in the Management of Chemorefractory Gestational Choriocarcinoma: Report of Two Cases.",
+      "Abstract: One of the most important treatment modalities for non-small cell lung cancer (NSCLC) is immune checkpoint inhibitor. Nevertheless, a small percentage of patients do not respond well to these therapies, highlighting the significance of identifying important CD8+ T cell subsets for immunotherapy and creating trustworthy biomarkers"
     ],
     [
-      "Title: Antiangiogenic therapy combined with immune checkpoint blockade in urothelial cancer: Systematic review and meta-analysis.",
-      "Title: Reversing NK cell exhaustion: a novel strategy combining immune checkpoint blockade with drug sensitivity enhancement in the treatment of hepatocellular carcinoma.",
-      "Title: What Is the Role of Fecal Microbiota Transplantation in Immunotherapy Trials? Current Perspectives and Future Directions."
+      "Abstract: Lung cancer remains a significant global health burden, with high incidence and mortality rates. Surgical resection followed by adjuvant systemic therapy is the standard of care for operable early-stage non-small cell lung cancer (NSCLC) and resectable stage IIIA disease. Adjuvant treatment regimens vary based on molecular and histological characteristics, with chemotherapy plus immunotherapy or targeted therapy being common approaches",
+      ". These results demonstrate the need to identify more effective therapies beyond simple PD1/PD-L1 blockade. Antibody-drug conjugates (ADC), vaccines, bispecific kinase inhibitors and fusion proteins involving the modulation of the tumor microenvironment are strategies to be exploited in the future. Also, in locally advanced cancers, the results of combining immunotherapy with chemoradiation treatment did not give the expected results",
+      "Abstract: One of the most important treatment modalities for non-small cell lung cancer (NSCLC) is immune checkpoint inhibitor. Nevertheless, a small percentage of patients do not respond well to these therapies, highlighting the significance of identifying important CD8+ T cell subsets for immunotherapy and creating trustworthy biomarkers"
     ]
   ],
   "answer": [
-    "The findings of this study suggest that XPR1 may be a potential therapeutic target for ovarian cancer.",
-    "Lung cancer is a leading cause of cancer-related mortality worldwide. Immunotherapy has emerged as a promising therapeutic strategy for lung cancer. The most common therapeutic targets for lung cancer immunotherapy are PD-1/PD-L1 and CTLA-4. PD-1/PD-L1 inhibitors have been approved for the treatment of non-small cell lung cancer (NSCLC) and small cell lung cancer (SCLC). The combination of PD-1/PD-L1 inhibitors with chemotherapy has been shown to improve overall survival (OS) in NSCLC. The combination of PD-1/PD-L1 inhibitors with targeted therapy has been shown to improve OS in NSCLC. The combination of PD-1/PD-L1 inhibitors with"
+    "Pembrolizumab is an immune checkpoint inhibitor that primarily targets the PD-1/PD-L1 pathway, enhancing CD8+ T cell activity and tumor cell killing.",
+    "The development of novel immunotherapies for lung cancer is crucial to improve treatment outcomes. Antibody-drug conjugates, vaccines, bispecific kinase inhibitors, and fusion proteins are promising strategies to modulate the tumor microenvironment. Additionally, identifying CD8+ T cell subsets and developing reliable biomarkers are essential for predicting treatment response."
   ],
   "ground_truth": [
     "Pembrolizumab is a monoclonal antibody that targets the PD-1 receptor, blocking its interaction with PD-L1 and PD-L2 to restore T-cell anti-tumor immune response in NSCLC.",

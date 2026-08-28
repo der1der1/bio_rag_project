@@ -1,8 +1,0 @@
-Question,Context Precision,Faithfulness,Answer Relevance
-What is the primary mechanism of action for Pembrolizumab in NSCLC?,0.2093,0.4592,0.2101
-What are common therapeutic targets for lung cancer immunotherapy?,0.3313,0.416,0.6822
-
-【RAG Triad 平均得分】:
- - Context Precision (檢索精準度): 0.2703
- - Faithfulness      (零幻覺忠實度): 0.4376
- - Answer Relevance  (回答相關度)  : 0.4462

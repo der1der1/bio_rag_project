@@ -1,0 +1,56 @@
+[
+  {
+    "question": "What is liquid biopsy?",
+    "answer": "Liquid biopsy is a non-invasive diagnostic approach that involves analyzing circulating tumor cells (CTCs) or circulating tumor DNA (ctDNA) in blood or other bodily fluids to detect and monitor cancer.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "How does liquid biopsy help in therapy response?",
+    "answer": "Liquid biopsy can help in therapy response by monitoring the presence and quantity of CTCs or ctDNA in blood, allowing clinicians to assess the effectiveness of treatment and make informed decisions about further therapy.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "What are the clinical applications of liquid biopsy in early stage cancers?",
+    "answer": "The clinical applications of liquid biopsy in early stage cancers include monitoring minimal residual disease (MRD) and therapy response, identifying patients at high risk of relapse, and guiding personalized treatment strategies.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "What is ctDNA?",
+    "answer": "Circulating cell-free tumor DNA",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "How does liquid biopsy detect MRD?",
+    "answer": "Through minimally invasive analyses of circulating cell-free tumor DNA (ctDNA)",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "What are the clinical applications of liquid biopsies?",
+    "answer": "Capturing minimal residual disease (MRD) and interpreting the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "What is SNMM?",
+    "answer": "Soft tissue sarcoma metastatic",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41140424/",
+    "context": ". Positive margins did not significantly impact overall survival in 11/12 studies. Overall survival over 20 years has remained poor with 70% of patients deceased in 5 years. About half of patients will develop distant failure and will thereafter rapidly decline. These data indicate need for advances in treatment of SNMM and new efforts with targeted immunotherapy offer a promising avenue toward improving survival outcomes."
+  },
+  {
+    "question": "What are the clinical applications of targeted immunotherapy in SNMM?",
+    "answer": "Improving survival outcomes",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41140424/",
+    "context": ". Positive margins did not significantly impact overall survival in 11/12 studies. Overall survival over 20 years has remained poor with 70% of patients deceased in 5 years. About half of patients will develop distant failure and will thereafter rapidly decline. These data indicate need for advances in treatment of SNMM and new efforts with targeted immunotherapy offer a promising avenue toward improving survival outcomes."
+  },
+  {
+    "question": "What is the relationship between positive margins and overall survival in SNMM?",
+    "answer": "No significant impact",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41140424/",
+    "context": ". Positive margins did not significantly impact overall survival in 11/12 studies. Overall survival over 20 years has remained poor with 70% of patients deceased in 5 years. About half of patients will develop distant failure and will thereafter rapidly decline. These data indicate need for advances in treatment of SNMM and new efforts with targeted immunotherapy offer a promising avenue toward improving survival outcomes."
+  }
+]

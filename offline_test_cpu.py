@@ -15,7 +15,7 @@ os.environ["HF_HUB_OFFLINE"] = "1"
 MODEL_PATH = "./models/pubmedbert-base-embeddings"
 DB_DIR = "./chroma_bio_db"
 
-print(f"⚙️ 正在載入 PubMedBERT (啟用 {NUM_THREADS} 個 CPU 線程加速)...")
+print(f"正在載入 PubMedBERT (啟用 {NUM_THREADS} 個 CPU 線程加速)...")
 embedding_model = HuggingFaceEmbeddings(
     model_name=MODEL_PATH,
     model_kwargs={'device': 'cpu'}

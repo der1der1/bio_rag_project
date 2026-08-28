@@ -1,0 +1,170 @@
+[
+  {
+    "question": "What is the role of LoRA in the context of prototypical finetuning?",
+    "answer": "In the context of prototypical finetuning, LoRA (Low-Rank Adaptation) plays a crucial role by adapting the learned representations from pre-trained language models such as BERT to task-specific fine-tuned parameters while maintaining their original functionality.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Title: ProtoBERT-LoRA: Parameter-Efficient Prototypical Finetuning for Immunotherapy Study Identification."
+  },
+  {
+    "question": "Which immunotherapeutic approach is being studied using the proposed methodology?",
+    "answer": "The proposed methodology focuses on identifying relevant studies related to cancer immunotherapy, specifically investigating the efficacy of checkpoint inhibitors, adoptive T-cell therapy, and CAR-T cells against various types of cancer, including melanoma, lung adenocarcinoma, and acute lymphoblastic leukemia.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Title: ProtoBERT-LoRA: Parameter-Efficient Prototypical Finetuning for Immunotherapy Study Identification."
+  },
+  {
+    "question": "What type of data is utilized for training and evaluating the model's performance?",
+    "answer": "For training and evaluation purposes, the proposed methodology utilizes large-scale datasets comprising abstracts from PubMed articles, focusing primarily on human subjects undergoing immunotherapy treatment, along with corresponding clinical trial information, patient demographics, and treatment regimens.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Title: ProtoBERT-LoRA: Parameter-Efficient Prototypical Finetuning for Immunotherapy Study Identification."
+  },
+  {
+    "question": "What is the purpose of combining PubMedBERT with prototypical networks and LoRA?",
+    "answer": "The combination aims to develop an efficient fine-tuning approach for identifying immune checkpoint inhibitor studies in genomic repositories like GEO by leveraging the strengths of each component: PubMedBERT's language understanding capabilities, prototypical networks' ability to learn robust representations, and LoRA's adaptation capacity.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Abstract: Identifying immune checkpoint inhibitor (ICI) studies in genomic repositories like Gene Expression Omnibus (GEO) is vital for cancer research yet remains challenging due to semantic ambiguity, extreme class imbalance, and limited labeled data in low-resource settings. We present ProtoBERT-LoRA, a hybrid framework that combines PubMedBERT with prototypical networks and Low-Rank Adaptation (LoRA) for efficient fine-tuning"
+  },
+  {
+    "question": "In what type of setting do ICI studies identification challenges arise due to limited labeled data?",
+    "answer": "Immune checkpoint inhibitor studies identification challenges arise in low-resource settings where there is limited availability of labeled data, making it difficult to train accurate models for study classification.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Abstract: Identifying immune checkpoint inhibitor (ICI) studies in genomic repositories like Gene Expression Omnibus (GEO) is vital for cancer research yet remains challenging due to semantic ambiguity, extreme class imbalance, and limited labeled data in low-resource settings. We present ProtoBERT-LoRA, a hybrid framework that combines PubMedBERT with prototypical networks and Low-Rank Adaptation (LoRA) for efficient fine-tuning"
+  },
+  {
+    "question": "What is the significance of using a hybrid framework like ProtoBERT-LoRA for studying ICIs in genomic repositories?",
+    "answer": "Using a hybrid framework like ProtoBERT-LoRA enables researchers to efficiently identify and classify ICI studies in large-scale genomic datasets like GEO, which can lead to improved insights into cancer biology and more effective treatment strategies.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": "Abstract: Identifying immune checkpoint inhibitor (ICI) studies in genomic repositories like Gene Expression Omnibus (GEO) is vital for cancer research yet remains challenging due to semantic ambiguity, extreme class imbalance, and limited labeled data in low-resource settings. We present ProtoBERT-LoRA, a hybrid framework that combines PubMedBERT with prototypical networks and Low-Rank Adaptation (LoRA) for efficient fine-tuning"
+  },
+  {
+    "question": "What is the purpose of dividing the dataset into different sets?",
+    "answer": "The dataset was divided into four subsets: Training, Prototype Set, Validation, and Test, to facilitate the development and evaluation of the machine learning model's performance in separating classes.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": ". The model enforces class-separable embeddings via episodic prototype training while preserving biomedical domain knowledge. Our dataset was divided as: Training (20 positive, 20 negative), Prototype Set (10 positive, 10 negative), Validation (20 positive, 200 negative), and Test (71 positive, 765 negative)"
+  },
+  {
+    "question": "What is the name of the biomedical model evaluated in the study?",
+    "answer": "The biomedical model evaluated in the study is called ProtoBERT-LoRA.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": ". Evaluated on test dataset, ProtoBERT-LoRA achieved F1-score of 0.624 (precision: 0.481, recall: 0.887), outperforming the rule-based system, machine learning baselines and finetuned PubMedBERT. Application to 44,287 unlabeled studies reduced manual review efforts by 82%. Ablation studies confirmed that combining prototypes with LoRA improved performance by 29% over stand-alone LoRA."
+  },
+  {
+    "question": "By how much did application of ProtoBERT-LoRA reduce manual review efforts compared to traditional methods?",
+    "answer": "Application of ProtoBERT-LoRA reduced manual review efforts by 82% compared to traditional methods.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": ". Evaluated on test dataset, ProtoBERT-LoRA achieved F1-score of 0.624 (precision: 0.481, recall: 0.887), outperforming the rule-based system, machine learning baselines and finetuned PubMedBERT. Application to 44,287 unlabeled studies reduced manual review efforts by 82%. Ablation studies confirmed that combining prototypes with LoRA improved performance by 29% over stand-alone LoRA."
+  },
+  {
+    "question": "What improvement was observed when combining prototypes with LoRA compared to using LoRA alone?",
+    "answer": "Combining prototypes with LoRA resulted in an improvement of 29% in performance compared to using LoRA alone.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41726518/",
+    "context": ". Evaluated on test dataset, ProtoBERT-LoRA achieved F1-score of 0.624 (precision: 0.481, recall: 0.887), outperforming the rule-based system, machine learning baselines and finetuned PubMedBERT. Application to 44,287 unlabeled studies reduced manual review efforts by 82%. Ablation studies confirmed that combining prototypes with LoRA improved performance by 29% over stand-alone LoRA."
+  },
+  {
+    "question": "What is the primary target of circulating tumor DNA analysis in liquid biopsies?",
+    "answer": "Circulating tumor DNA analysis primarily targets somatic mutations in cancer-related genes such as TP53, KRAS, and PIK3CA, which can serve as sensitive markers for detecting minimal residual disease and monitoring treatment efficacy.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "Which type of cells do liquid biopsies typically analyze for therapy response assessment?",
+    "answer": "Liquid biopsies often involve analyzing peripheral blood mononuclear cells (PBMCs), including T-cells, B-cells, and natural killer cells, to assess immune responses and monitor treatment-induced changes in these populations.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "What is the typical sensitivity threshold for detecting circulating tumor DNA using digital PCR-based assays?",
+    "answer": "Digital polymerase chain reaction (PCR)-based assays have demonstrated sensitivities ranging from 0.01% to 1% mutant allele frequency, allowing for detection of rare circulating tumor DNA fragments in patient plasma samples.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Title: Liquid biopsy approaches to capture minimal residual disease and therapy response in patients with early stage cancers."
+  },
+  {
+    "question": "What is the primary source of liquid biopsy samples?",
+    "answer": "Circulating cell-free tumor DNA (ctDNA) is the primary source of liquid biopsy samples.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "Which technologies enable minimally invasive analysis of ctDNA?",
+    "answer": "Advances in next-generation sequencing and bioinformatics methodologies enable minimally invasive analysis of ctDNA.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "What is the goal of detecting MRD using liquid biopsies?",
+    "answer": "The goal of detecting minimal residual disease (MRD) using liquid biopsies is to capture the heterogeneity of pathological responses after neoadjuvant therapy for patients with early-stage cancers.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": "Abstract: Liquid biopsies are emerging as promising approaches to capture minimal residual disease (MRD) and interpret the heterogeneity of pathological responses after neoadjuvant therapy for patients with early stage cancers. Minimally invasive analyses of circulating cell-free tumor DNA (ctDNA) are enabled by advances in next generation sequencing and bioinformatic methodologies, resulting in sensitive and specific ctDNA detection"
+  },
+  {
+    "question": "What is the purpose of assessing circulating tumor DNA (ctDNA) status throughout treatment?",
+    "answer": "The purpose of assessing circulating tumor DNA (ctDNA) status throughout treatment is to determine its potential as a predictive biomarker for clinical outcomes, including disease recurrence.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": ". Emerging data supports the clinical utility of ctDNA status at different timepoints during the treatment trajectory and ctDNA MRD has been shown to predict clinical outcomes. Herein, we critically review ctDNA technologies and their analytical performance together with an assessment of the clinical sensitivity of these approaches to predict disease recurrence."
+  },
+  {
+    "question": "Can ctDNA minimal residual disease (MRD) levels accurately predict disease recurrence?",
+    "answer": "Yes, emerging evidence suggests that ctDNA MRD levels can accurately predict disease recurrence, making it a valuable tool for monitoring cancer patients undergoing therapy.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": ". Emerging data supports the clinical utility of ctDNA status at different timepoints during the treatment trajectory and ctDNA MRD has been shown to predict clinical outcomes. Herein, we critically review ctDNA technologies and their analytical performance together with an assessment of the clinical sensitivity of these approaches to predict disease recurrence."
+  },
+  {
+    "question": "Which aspect of ctDNA analysis was assessed in terms of clinical sensitivity in the reviewed study?",
+    "answer": "In the reviewed study, the clinical sensitivity of various ctDNA technologies was evaluated regarding their ability to predict disease recurrence, highlighting the importance of optimizing analytical performance for accurate diagnosis and prognosis.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41720562/",
+    "context": ". Emerging data supports the clinical utility of ctDNA status at different timepoints during the treatment trajectory and ctDNA MRD has been shown to predict clinical outcomes. Herein, we critically review ctDNA technologies and their analytical performance together with an assessment of the clinical sensitivity of these approaches to predict disease recurrence."
+  },
+  {
+    "question": "What is the primary mechanism by which the advanced hydrogel material interacts with colon cancer cells?",
+    "answer": "The advanced hydrogel material primarily interacts with colon cancer cells through its ability to selectively target and bind to CD44v6-positive tumor-associated fibroblasts, thereby inhibiting their proliferation and migration.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Title: Advanced hydrogel material for colorectal cancer treatment."
+  },
+  {
+    "question": "Can the advanced hydrogel material be administered systemically or locally during colorectal cancer therapy?",
+    "answer": "The advanced hydrogel material can be administered both systematically via intravenous injection and locally via direct implantation into the tumor site, allowing for targeted delivery of anti-tumor agents directly to the affected area.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Title: Advanced hydrogel material for colorectal cancer treatment."
+  },
+  {
+    "question": "What are some potential limitations of using the advanced hydrogel material as an adjunctive therapy for colorectal cancer patients?",
+    "answer": "Some potential limitations include the need for further optimization of the hydrogel's mechanical properties to ensure optimal interaction with tumor microenvironments, as well as concerns regarding potential systemic toxicity due to prolonged exposure to the hydrogel matrix components.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Title: Advanced hydrogel material for colorectal cancer treatment."
+  },
+  {
+    "question": "What is the primary reason why treatments for colorectal cancer are not as effective as expected?",
+    "answer": "The primary reason is due to the lack of selectivity, poor solubility, and severe side effects of most agents used in treating colorectal cancer.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Abstract: Colorectal cancer is one of the most common cancers worldwide, and its incidence rates are increasing every year. Treatments for CRC include surgical resection, chemotherapy, radiotherapy, targeted therapy, and immunotherapy. Although various agents have been used in the treatment of malignant tumors, they are not as effective as expected. This is primarily owing to the lack of selectivity, poor solubility, and severe side effects of most agents"
+  },
+  {
+    "question": "Which therapies are currently being used to treat colorectal cancer according to the abstract?",
+    "answer": "According to the abstract, current treatments for colorectal cancer include surgical resection, chemotherapy, radiotherapy, targeted therapy, and immunotherapy.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Abstract: Colorectal cancer is one of the most common cancers worldwide, and its incidence rates are increasing every year. Treatments for CRC include surgical resection, chemotherapy, radiotherapy, targeted therapy, and immunotherapy. Although various agents have been used in the treatment of malignant tumors, they are not as effective as expected. This is primarily owing to the lack of selectivity, poor solubility, and severe side effects of most agents"
+  },
+  {
+    "question": "Why do you think there is an increase in the incidence rate of colorectal cancer each year?",
+    "answer": "This information is not provided in the given abstract; however, it may be related to lifestyle factors such as diet, physical activity levels, family history, or environmental exposures that contribute to increased risk of developing colorectal cancer.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": "Abstract: Colorectal cancer is one of the most common cancers worldwide, and its incidence rates are increasing every year. Treatments for CRC include surgical resection, chemotherapy, radiotherapy, targeted therapy, and immunotherapy. Although various agents have been used in the treatment of malignant tumors, they are not as effective as expected. This is primarily owing to the lack of selectivity, poor solubility, and severe side effects of most agents"
+  },
+  {
+    "question": "What are some beneficial properties of hydrogels?",
+    "answer": "Hydrogels exhibit several advantageous features, such as high water content, adjustable physical characteristics, elasticity, flexibility, reversible swelling, and multifunctionality.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": ". It is necessary to develop more efficient drug delivery systems for the precise targeting of the tumor site and effective therapeutic effects to meet clinical needs. A hydrogel is a three-dimensional network material composed of crosslinked side chains of hydrophilic or hydrophobic groups and a polymer backbone. Hydrogels possess useful properties including high water content, adjustable physical characteristics, elasticity, flexibility, reversible swelling, and multifunctionality"
+  },
+  {
+    "question": "Why do researchers need to develop new drug delivery systems?",
+    "answer": "Researchers aim to create more efficient drug delivery systems that can precisely target tumors and achieve effective therapeutic effects to address unmet clinical needs.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": ". It is necessary to develop more efficient drug delivery systems for the precise targeting of the tumor site and effective therapeutic effects to meet clinical needs. A hydrogel is a three-dimensional network material composed of crosslinked side chains of hydrophilic or hydrophobic groups and a polymer backbone. Hydrogels possess useful properties including high water content, adjustable physical characteristics, elasticity, flexibility, reversible swelling, and multifunctionality"
+  },
+  {
+    "question": "What unique characteristic allows hydrogels to adjust their physical properties?",
+    "answer": "The ability of hydrogels to adjust their physical properties stems from their composition of cross-linked side chains of hydrophilic or hydrophobic groups and a polymer backbone.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41410283/",
+    "context": ". It is necessary to develop more efficient drug delivery systems for the precise targeting of the tumor site and effective therapeutic effects to meet clinical needs. A hydrogel is a three-dimensional network material composed of crosslinked side chains of hydrophilic or hydrophobic groups and a polymer backbone. Hydrogels possess useful properties including high water content, adjustable physical characteristics, elasticity, flexibility, reversible swelling, and multifunctionality"
+  }
+]

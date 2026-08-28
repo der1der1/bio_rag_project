@@ -41,7 +41,7 @@ LOCAL_MODEL_PATH = os.path.join(BASE_DIR, "models/Meta-Llama-3-8B-Instruct")
 BASE_MODEL_ID = LOCAL_MODEL_PATH if os.path.exists(LOCAL_MODEL_PATH) else "meta-llama/Meta-Llama-3-8B-Instruct"
 
 # 微調好的 LoRA Adapter 存放目錄
-ADAPTER_PATH = os.path.join(BASE_DIR, "bio_llama3_adapter")
+ADAPTER_PATH = os.path.join(BASE_DIR, "bio_llama3_adapter_v2")
 
 print(f"正在載入 Tokenizer 與基底模型 ({BASE_MODEL_ID})...")
 tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL_ID, local_files_only=True)
